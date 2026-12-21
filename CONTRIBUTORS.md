@@ -2,24 +2,7 @@
 
 <!-- BEGIN GENERATED CONTRIBUTORS (contributors.yml; do not hand-edit) -->
 
-- [@17xande](https://github.com/17xande)
-- [@AbdurahmanAlmehdi](https://github.com/AbdurahmanAlmehdi)
-- [@c4software](https://github.com/c4software)
-- [@cd-4](https://github.com/cd-4)
-- [@coolswood](https://github.com/coolswood)
-- [@DavidSnoble](https://github.com/DavidSnoble)
-- [@DerrickDW](https://github.com/DerrickDW)
-- [@dl-alexandre](https://github.com/dl-alexandre)
-- [@edimoldovan](https://github.com/edimoldovan)
-- [@Gobbledegookie](https://github.com/Gobbledegookie)
-- [@imatrixcz](https://github.com/imatrixcz)
-- [@innotelinc](https://github.com/innotelinc)
-- [@lacion](https://github.com/lacion)
-- [@m9tdev](https://github.com/m9tdev)
-- [@marcostorto](https://github.com/marcostorto)
-- [@rynalde](https://github.com/rynalde)
-- [@sharmis-tp](https://github.com/sharmis-tp)
-- [@vintoware](https://github.com/vintoware)
+_No outside contributor accounts recorded yet._
 
 _Linked GitHub accounts only. Anonymous (unlinked) commit authors are
 enumerable through the API (anon=true) but are identified there only by
